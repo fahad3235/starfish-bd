@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Starfish BD — সমুদ্র-তারা</title>
+<meta name="description" content="Offline bilingual EN/Bangla field guide to the sea stars of the Bay of Bengal and Bangladesh coast — species, identify, protect, quiz, sighting log.">
+<link rel="stylesheet" href="css/styles.css"></head>
+<body>
+<header><div class="wrap">
+<div class="wave" aria-hidden="true"></div>
+<h1 id="title">Starfish BD</h1><p id="subtitle" class="sub"></p>
+<button id="langBtn" type="button">বাংলা</button>
+<nav id="tabs" aria-label="Sections"></nav>
+</div></header>
+<main class="wrap">
+<section id="tab-guide"></section>
+<section id="tab-species" hidden>
+<div class="row"><input id="q" type="search" aria-label="Search species">
+<select id="kind" aria-label="Record status"><option value="all">All</option><option value="bay">Bay of Bengal recorded</option><option value="regional">Regional, BD unconfirmed</option></select></div>
+<div id="spList" class="grid"></div><p id="spEmpty" class="empty" hidden></p>
+</section>
+<section id="tab-identify" hidden><div id="idBox"></div>
+<button id="idBtn" type="button"></button><div id="idOut" aria-live="polite"></div></section>
+<section id="tab-protect" hidden><div id="protectList" class="grid"></div></section>
+<section id="tab-log" hidden>
+<div class="row"><select id="lSpecies" aria-label="Species"></select>
+<input id="lDate" type="date" aria-label="Date">
+<input id="lPlace" type="text" maxlength="80" aria-label="Place">
+<input id="lCount" type="number" min="1" max="999" value="1" aria-label="Count">
+<button id="lAdd" type="button"></button></div>
+<p id="lMsg" class="msg" aria-live="polite"></p><div id="lStats"></div><div id="lList"></div>
+<div class="row"><button id="lExport" type="button"></button>
+<button id="lClear" type="button"></button></div>
+</section>
+<section id="tab-quiz" hidden><div id="quizBox"></div>
+<button id="qBtn" type="button"></button><p id="qOut" aria-live="polite"></p></section>
+</main>
+<footer class="wrap"><p id="foot"></p></footer>
+<script src="js/core.js"></script><script src="js/app.js"></script>
+</body></html>
